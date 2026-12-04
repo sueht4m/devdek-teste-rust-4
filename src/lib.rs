@@ -36,3 +36,4 @@ pub mod produto_35;
 pub mod soma_36;
 pub mod diferenca_37;
 pub mod produto_38;
+pub mod soma_39;
