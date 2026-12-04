@@ -30,3 +30,4 @@ pub mod produto_29;
 pub mod soma_30;
 pub mod diferenca_31;
 pub mod produto_32;
+pub mod soma_33;
