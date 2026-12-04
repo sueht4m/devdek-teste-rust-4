@@ -22,3 +22,4 @@ pub mod soma_21;
 pub mod diferenca_22;
 pub mod produto_23;
 pub mod soma_24;
+pub mod diferenca_25;
