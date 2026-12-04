@@ -15,3 +15,4 @@ pub mod produto_14;
 pub mod soma_15;
 pub mod diferenca_16;
 pub mod produto_17;
+pub mod soma_18;
