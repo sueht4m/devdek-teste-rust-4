@@ -3,3 +3,4 @@ pub mod produto_2;
 pub mod soma_3;
 pub mod diferenca_4;
 pub mod produto_5;
+pub mod soma_6;
